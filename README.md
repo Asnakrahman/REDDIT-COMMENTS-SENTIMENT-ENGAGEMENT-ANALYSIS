@@ -1,81 +1,151 @@
-Reddit Comments – Sentiment & Engagement Analysis
+Reddit Sentiment & Engagement Analysis
 
-Project Overview
+Excel & Power BI Data Analytics Project
 
-This project analyzes 1,000,663 Reddit comments to explore sentiment patterns, engagement levels, controversiality, and award distribution using Microsoft Excel.
+📌 Project Overview
 
-The objective is to identify meaningful patterns in Reddit discussions through data cleaning, statistical analysis, and data visualization.
+This project focuses on analyzing Reddit comments to understand sentiment distribution, comment engagement, scoring patterns, and controversial discussions.
 
-Tools & Skills
+The project was completed using Microsoft Excel for data cleaning, analysis, and dashboard creation, followed by Microsoft Power BI for interactive data visualization, DAX calculations, and report development.
+
+🎯 Project Objectives
+
+- Analyze Reddit comments based on Positive, Negative, and Neutral sentiment.
+- Understand comment score and engagement patterns.
+- Identify controversial comments.
+- Explore sentiment trends over time.
+- Perform data cleaning and preprocessing.
+- Create interactive dashboards and visual reports.
+
+📂 Dataset
+
+- Dataset: Reddit Comments Sentiment Dataset
+- Sample Size: 50,000 comments for Power BI analysis
+- Data Source: Reddit comments dataset
+- Data Processing: Data cleaning, duplicate handling, and preparation.
+
+🛠️ Tools & Technologies
 
 - Microsoft Excel
-- Data Cleaning and Validation
+- Microsoft Power BI
+- DAX (Data Analysis Expressions)
+- Data Cleaning
+- Data Analysis
+- Data Visualization
+
+🔹 Phase 1: Microsoft Excel Analysis
+
+Excel was used for data cleaning, calculations, analysis, and dashboard development.
+
+Excel Tasks
+
+- Data cleaning and preprocessing
+- Handling duplicate records
+- Sentiment classification analysis
+- Score and engagement analysis
+- Controversiality analysis
+- Statistical calculations using Excel formulas
+- PivotTables and charts
+- Dashboard creation
+
+Excel Features Used
+
+- SUM
+- COUNT
+- AVERAGE
+- IF
+- Lookup functions
 - PivotTables
+- PivotCharts
+- Data visualization
+
+🔹 Phase 2: Microsoft Power BI Analysis
+
+Power BI was used to develop an interactive dashboard and perform additional analysis using DAX.
+
+Power BI Tasks
+
+- Data import and transformation
+- DAX measure creation
+- KPI development
+- Interactive visualizations
+- Sentiment distribution analysis
+- Score analysis
+- Controversiality analysis
+- Monthly trend analysis
+- Interactive report development
+
+DAX Measures
+
+- Total Comments
+- Positive Comments
+- Negative Comments
+- Neutral Comments
+- Positive %
+- Negative %
+- Neutral %
+- Average Score
+- Total Score
+- Controversial Comments
+- Controversiality Rate
+
+📊 Dashboard Features
+
+Excel Dashboard
+
+- Sentiment distribution
+- Comment score analysis
+- Engagement analysis
+- Controversiality analysis
+- Sentiment-based charts
+
+Power BI Dashboard
+
+- Total Comments KPI
+- Positive, Negative, and Neutral percentages
+- Average Score KPI
+- Controversial Comments KPI
+- Controversiality Rate KPI
+- Sentiment Distribution Donut Chart
+- Average Score by Sentiment Bar Chart
+- Controversial Comments by Sentiment Column Chart
+- Monthly Sentiment Trend Line Chart
+- Interactive Sentiment Slicer
+
+📈 Project Outcomes
+
+This project provides insights into:
+
+- Sentiment distribution among Reddit comments.
+- Differences in scores across sentiment categories.
+- Patterns in controversial discussions.
+- Comment activity and sentiment trends over time.
+
+📁 Project Deliverables
+
+- Excel Analysis Workbook
+- Excel Dashboard (PDF)
+- Power BI Dashboard
+- Power BI Report
+- DAX Measures
+- Project Documentation
+
+💡 Skills Demonstrated
+
+- Data Cleaning
+- Data Analysis
 - Excel Formulas
-- Sentiment Analysis
+- PivotTables and PivotCharts
+- Power BI
+- DAX
 - Data Visualization
 - Dashboard Development
+- Analytical Thinking
 
-Data Preparation
+👩‍💻 Author
 
-- Removed 1,421 duplicate records.
-- Converted Unix timestamps into readable date-time values.
-- Created a month helper column for trend analysis.
-- Checked missing values and data types.
-- Validated sentiment labels against VADER compound-score thresholds.
+Asna K Abdul Rahman
 
-Key Findings
+Aspiring Data Analyst
 
-Sentiment Distribution
-
-- Positive: 51.23%
-- Negative: 26.80%
-- Neutral: 21.98%
-
-Average Engagement Score
-
-- Positive: 7.20
-- Negative: 7.70
-- Neutral: 6.85
-
-Total Engagement Score
-
-- Positive: 3,690,256
-- Negative: 2,064,451
-- Neutral: 1,506,718
-
-Controversiality Rate
-
-- Positive: 2.15%
-- Negative: 2.98%
-- Neutral: 1.99%
-
-Average Awards
-
-- Positive: 0.004088
-- Negative: 0.004369
-- Neutral: 0.003328
-
-Award Incidence Rate
-
-- Positive: 0.0734%
-- Negative: 0.094%
-- Neutral: 0.065%
-
-Key Insights
-
-- Positive sentiment represents the largest share of comments.
-- Negative comments have the highest average engagement score.
-- Negative comments also have the highest controversiality rate.
-- Positive comments contribute the largest total engagement score.
-- Comments receiving awards are relatively rare.
-
-Project Structure
-
-- "Dashboard" – Visual presentation of the analysis.
-- "Data & Analysis" – Dataset preparation and analytical work.
-- "Reddit sentiment importance" – Project findings and sentiment-related analysis.
-
-Conclusion
-
-This project demonstrates the use of Microsoft Excel to clean, analyze, interpret, and visualize a large dataset. It highlights how sentiment categories relate to engagement, controversiality, and awards in Reddit discussions.
+Skills: Microsoft Excel | Power BI | DAX | Data Analysis
